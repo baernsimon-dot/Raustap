@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fullscreen-fix",
+  "version": "${version}",
+  "name": "Fullscreen Fix",
+  "description": "Minecraft bleibt im Vollbild offen und wird nicht minimiert, wenn die Maus auf einen anderen Monitor wandert oder das Fenster den Fokus verliert.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.fullscreenfix.FullscreenFixClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "fabric-api": "*"
+  }
+}
